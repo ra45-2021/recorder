@@ -14,6 +14,6 @@ public class ConnectionParams {
 
     public static final String PASSWORD =
             System.getenv().getOrDefault(
-                    "BP2_DB_PASSWORD", "Bp2Project2026"
+                    "BP2_DB_PASSWORD", "bp2_e"
             );
 }
